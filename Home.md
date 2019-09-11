@@ -1,0 +1,1 @@
+This repository is for the web app of Beep. To create consistent development experience we use [Docker](Docker)
