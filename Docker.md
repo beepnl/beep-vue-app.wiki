@@ -1,3 +1,5 @@
+TODO Add docker entrypoint that does initial npm install
+
 We use Docker in development. This ensures a consistent development environment and allows for easy onboarding.
 Because everything is run and built using node from the same Docker container, there are no problems when developers are running different versions of node.
 
