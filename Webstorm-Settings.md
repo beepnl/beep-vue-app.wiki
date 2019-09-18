@@ -14,6 +14,8 @@ Preferences > Tools > File Watchers
 
 Click the plus sign and select Prettier. Default settings should be fine. Click ok.
 
+Do this once for javascript files and once for vue template files.
+
 ## Semicolons
 
 In line with Vue coding standards, we do not use semicolons in our code. Pretter and ESLint are configured to remove them. Webstorm has a default inspection that contradicts these code standards. We need to disable this:
